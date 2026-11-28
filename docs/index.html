@@ -48,7 +48,7 @@
         "@type": "SoftwareApplication",
         "name": "TBIPTV Xstream",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+, tvOS 17+, Android, Android TV, Xbox, Windows 10+",
+        "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+, tvOS 17+, Android, Android TV, Tizen, Xbox, Windows 10+",
         "softwareVersion": "1.3",
         "description": "Pay once, no subscription. TBIPTV Xstream is an IPTV player for Xtream Codes or M3U playlists you already have. Live TV, films and series. It does not include channels.",
         "inLanguage": "en-GB",
@@ -70,7 +70,7 @@
           "While a stream plays: search channels, recent channels, lock the controls, and stream info",
           "PIN-locked or hidden categories, favourite folders and search"
         ],
-        "keywords": "IPTV player, Xtream Codes, Xstream, M3U, Picture in Picture, CarPlay, Android Auto, no subscription, one-time purchase, iPhone, iPhone Duo, iPad, Android, Google TV, Xbox, Windows, Mac, Apple TV, live TV",
+        "keywords": "IPTV player, Xtream Codes, Xstream, M3U, Picture in Picture, CarPlay, Android Auto, no subscription, one-time purchase, iPhone, iPhone Duo, iPad, Android, Google TV, Samsung TV, Xbox, Windows, Mac, Apple TV, live TV",
         "url": "https://www.tbiptv.co.uk/",
         "installUrl": "https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574",
         "downloadUrl": "https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574",
@@ -160,7 +160,7 @@
             "name": "Does it have Picture in Picture?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Google TV, Xbox and Windows, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV."
+              "text": "Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Google TV, Xbox and Windows, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV or Samsung TV."
             }
           },
           {
@@ -192,7 +192,7 @@
             "name": "Which devices and OS versions are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later on Apple silicon or Intel. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Google TV is on the way."
+              "text": "iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later on Apple silicon or Intel. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Google TV and Samsung TV are on the way."
             }
           },
           {
@@ -221,10 +221,18 @@
           },
           {
             "@type": "Question",
+            "name": "How does the Samsung TV licence work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Samsung TV is on Samsung Apps, you pay once on the TV with Samsung Checkout. There is no TBIPTV account. Sideload tests on a Developer-mode TV can pay on the phone instead."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "How do refunds and support work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Refunds go through Apple or Microsoft using their store policies. TBIPTV Xstream has no separate account. For bugs or ideas, use Questions and support on this page or github.com/easalesltd/tbiptv-player/issues."
+              "text": "Refunds go through Apple, Microsoft or Samsung using their store policies. A Developer-mode Samsung TV unlock paid on the phone is refunded through Stripe. TBIPTV Xstream has no separate account. For bugs or ideas, use Questions and support on this page or github.com/easalesltd/tbiptv-player/issues."
             }
           }
         ]
@@ -1007,7 +1015,7 @@
           </div>
         </figure>
         <div class="hero-copy hero-in">
-          <p class="lede">Bring your own Xtream or M3U playlist. Live TV, films and series on iPhone, iPad, Mac, Apple TV, Android, Xbox and Windows—with Picture in Picture, and CarPlay or Android Auto in the car where supported.</p>
+          <p class="lede">Bring your own Xtream or M3U playlist. Live TV, films and series on iPhone, iPad, Mac, Apple TV, Android, Xbox and Windows—with Picture in Picture, and CarPlay or Android Auto in the car where supported. Samsung TV is on the way.</p>
           <p class="pill">£2.99 once · No app subscription · Player only</p>
           <div class="actions" id="download">
             <a class="btn outline" href="https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574">
@@ -1042,8 +1050,15 @@
                 <small>Phone &amp; tablet · Play Store</small>
               </span>
             </a>
+            <span class="btn outline soon" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17A1.5 1.5 0 0 1 22 7v9a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 16V7a1.5 1.5 0 0 1 1.5-1.5zm4.5 14h8"/></svg>
+              <span class="btn-copy">
+                <strong>Samsung TV</strong>
+                <small>Coming soon · Samsung Apps</small>
+              </span>
+            </span>
           </div>
-          <p class="tv-note">Apple TV is on the <a href="https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574?platform=appleTV">App Store</a>. Android phone and tablet are on <a href="https://play.google.com/store/apps/details?id=com.easalesltd.tbiptvxstream">Google Play</a>. Google TV is on the way. Ask on <a href="https://www.instagram.com/tbiptvxstream/">Instagram</a> or <a href="#feedback">Questions and support</a>.</p>
+          <p class="tv-note">Apple TV is on the <a href="https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574?platform=appleTV">App Store</a>. Android phone and tablet are on <a href="https://play.google.com/store/apps/details?id=com.easalesltd.tbiptvxstream">Google Play</a>. Google TV and Samsung TV are on the way. Ask on <a href="https://www.instagram.com/tbiptvxstream/">Instagram</a> or <a href="#feedback">Questions and support</a>.</p>
         </div>
       </section>
 
@@ -1080,6 +1095,7 @@
           <button type="button" role="tab" aria-selected="false" data-device="xbox">Xbox</button>
           <button type="button" role="tab" aria-selected="false" data-device="android">Android</button>
           <button type="button" role="tab" aria-selected="false" data-device="googletv">Google TV <span class="soon">Soon</span></button>
+          <button type="button" role="tab" aria-selected="false" data-device="samsung">Samsung TV <span class="soon">Soon</span></button>
           <button type="button" role="tab" aria-selected="false" data-device="tv">Apple TV</button>
         </div>
         <div class="showroom" id="showroom"></div>
@@ -1150,7 +1166,7 @@
           <article class="else-card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="14" height="10" rx="2"/><rect x="11" y="12" width="10" height="7" rx="1.5"/></svg>
             <h3>Picture in Picture</h3>
-            <p>On iPhone, iPad, Mac, and Android phones and tablets, leave the app and keep watching in a Picture in Picture window. On Google TV, Xbox and Windows, a mini player sits in the corner while you browse. On a computer, a double-click tucks the picture into the corner.</p>
+            <p>On iPhone, iPad, Mac, and Android phones and tablets, leave the app and keep watching in a Picture in Picture window. On Google TV, Xbox and Windows, a mini player sits in the corner while you browse. On a computer, a double-click tucks the picture into the corner. Picture in Picture is not on Apple TV or Samsung TV.</p>
           </article>
           <article class="else-card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><rect x="12" y="11" width="7" height="5" rx="1"/></svg>
@@ -1201,6 +1217,7 @@
           <button type="button" role="tab" aria-selected="false" data-update="ipad">iPad</button>
           <button type="button" role="tab" aria-selected="false" data-update="android">Android</button>
           <button type="button" role="tab" aria-selected="false" data-update="googletv">Google TV <span class="soon">Soon</span></button>
+          <button type="button" role="tab" aria-selected="false" data-update="samsung">Samsung TV <span class="soon">Soon</span></button>
           <button type="button" role="tab" aria-selected="false" data-update="mac">Mac</button>
           <button type="button" role="tab" aria-selected="false" data-update="xbox">Xbox</button>
           <button type="button" role="tab" aria-selected="false" data-update="windows">Windows</button>
@@ -1300,6 +1317,29 @@
               <li><span class="ver">1.0</span><span>First Google TV release: add your own Xtream Codes or M3U playlist, then watch live TV, films and series with the remote. No channels included.</span></li>
               <li><span class="ver">1.0</span><span>A mini player sits in the corner while you browse. Back from full screen keeps the picture going.</span></li>
               <li><span class="ver">1.0</span><span>Home, Live TV, films, series, search and saved playlists, with a side menu made for a television.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="update-panel" data-update-panel="samsung">
+          <p class="update-now">Coming soon. The first Samsung TV version is on the way.</p>
+          <div class="tracker" tabindex="0">
+            <ul class="tracker-list">
+              <li><span class="ver">1.0.12</span><span>Selected films, series and categories use one clean white border on the card. The TV’s extra glow around the highlight is turned off.</span></li>
+              <li><span class="ver">1.0.11</span><span>Home leaves a clear white border around the live window or poster you have selected, with more space between titles.</span></li>
+              <li><span class="ver">1.0.10</span><span>Series seasons and episode cards have more space, so the season picker and titles are easier to read.</span></li>
+              <li><span class="ver">1.0.9</span><span>When an episode finishes, the next one in that series starts on its own. Next is also on the player bar.</span></li>
+              <li><span class="ver">1.0.8</span><span>Home shows trending films and series from your playlist under the live window, instead of a generic film and series row.</span></li>
+              <li><span class="ver">1.0.7</span><span>The TV Guide opens on listings. Pick a category from a dropdown instead of a row of every group. The white highlight around films, series and categories sits fully around the item you are on.</span></li>
+              <li><span class="ver">1.0.6</span><span>The film and series progress bar sits above the player buttons. Those buttons can be highlighted with the remote and OK presses them.</span></li>
+              <li><span class="ver">1.0.5</span><span>Open an actor or director on a film or series page to see other titles with them in your playlist, instead of leaving the app for IMDb.</span></li>
+              <li><span class="ver">1.0.4</span><span>Live TV on Home stays in the live window. Films and series can be scrubbed: tap left or right for 10 seconds, or hold to move along and let go to play from there. Audio, subtitles and fit or fill are on the player bar when the TV supports them.</span></li>
+              <li><span class="ver">1.0.4</span><span>Series has a season picker and episode cards. The TV Guide shows now, next and later listings instead of a copy of the channel list. Film pages scroll so you can read the cast.</span></li>
+              <li><span class="ver">1.0.3</span><span>Film and series pages show cast and director photos, a Wikipedia plot when the playlist has none, and IMDb or Wikipedia in the TV browser when those pages exist.</span></li>
+              <li><span class="ver">1.0.1</span><span>Pay once on the TV with Samsung Checkout. It stays on that television. There is no TBIPTV account, and no monthly app fee.</span></li>
+              <li><span class="ver">1.0</span><span>First Samsung TV release: add your own Xtream Codes or M3U playlist, then watch live TV, films and series with the remote. No channels included. Samsung Smart TVs from 2018 onward.</span></li>
+              <li><span class="ver">1.0</span><span>Home is a wide live stage with Continue watching, Sport on now, and poster shelves below, same idea as Apple TV.</span></li>
+              <li><span class="ver">1.0</span><span>On Live TV, the first click plays in the preview. Click the same channel again for full screen. Back keeps the picture going.</span></li>
+              <li><span class="ver">1.0</span><span>Movies and series keep a category list on the left and large posters on the right. The top menu is Home, Live, Movies, Series, Guide, Favourites, Search and Settings.</span></li>
             </ul>
           </div>
         </div>
@@ -1453,7 +1493,7 @@
           </article>
           <article class="card">
             <h3>Does it have Picture in Picture?</h3>
-            <p>Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Google TV, Xbox and Windows, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV.</p>
+            <p>Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Google TV, Xbox and Windows, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV or Samsung TV.</p>
           </article>
           <article class="card">
             <h3>Does it work with CarPlay and Android Auto?</h3>
@@ -1469,7 +1509,7 @@
           </article>
           <article class="card">
             <h3>Which devices and OS versions are supported?</h3>
-            <p>iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Google TV is on the way.</p>
+            <p>iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Google TV and Samsung TV are on the way.</p>
           </article>
           <article class="card">
             <h3>What are Xtream Codes?</h3>
@@ -1484,8 +1524,12 @@
             <p>Apple lists TBIPTV Xstream as one app. One purchase on your Apple ID can cover iPhone, iPad, Mac and Apple TV.</p>
           </article>
           <article class="card">
+            <h3>How does the Samsung TV licence work?</h3>
+            <p>When it is on Samsung Apps, you pay once on the TV with Samsung Checkout. There is no TBIPTV account. A Developer-mode TV that is not from the store can still pay on your phone at <a href="activate.html">tbiptv.co.uk/activate</a>.</p>
+          </article>
+          <article class="card">
             <h3>How do refunds and support work?</h3>
-            <p>Refunds are through <a href="https://reportaproblem.apple.com/">Apple</a> or <a href="https://account.microsoft.com/">Microsoft</a> under their store rules. There is no TBIPTV account. Bugs and ideas: use <a href="#feedback">Questions and support</a> below or <a href="https://github.com/easalesltd/tbiptv-player/issues">GitHub</a>.</p>
+            <p>Refunds are through <a href="https://reportaproblem.apple.com/">Apple</a>, <a href="https://account.microsoft.com/">Microsoft</a> or Samsung Apps under their store rules. A Developer-mode Samsung TV unlock paid on the phone is refunded through Stripe. There is no TBIPTV account. Bugs and ideas: use <a href="#feedback">Questions and support</a> below or <a href="https://github.com/easalesltd/tbiptv-player/issues">GitHub</a>.</p>
           </article>
         </div>
       </section>
@@ -1508,6 +1552,7 @@
                 <option>iPad</option>
                 <option>Android</option>
                 <option>Google TV</option>
+                <option>Samsung TV</option>
                 <option>Xbox</option>
                 <option>Mac</option>
                 <option>Apple TV</option>
@@ -1597,6 +1642,7 @@
         ipad: { frame: "tablet", shots: set("ipad", " on iPad") },
         android: { frame: "phone", shots: set("android", " on Android") },
         googletv: { soon: true, message: "Google TV is coming soon. Add your own playlist, then watch with the remote. A mini player sits in the corner while you browse." },
+        samsung: { soon: true, message: "Samsung TV is coming soon. Pay once on the TV with Samsung Checkout, then add your own playlist and watch with the remote. Home keeps live TV in its window, with trending films and series from your playlist underneath. Samsung Smart TVs from 2018 onward." },
         mac: { frame: "wide", shots: set("mac", " on Mac") },
         xbox: {
           frame: "wide",
