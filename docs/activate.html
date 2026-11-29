@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unlock Samsung TV — TBIPTV Xstream</title>
+  <meta name="description" content="Pay £2.99 once to unlock TBIPTV Xstream on this Samsung TV. Player only. No channels included.">
+  <link rel="canonical" href="https://www.tbiptv.co.uk/activate.html">
+  <style>
+    :root { --bg: #0b0d12; --card: #14171e; --accent: #5a8eff; --text: #f0f0f0; --muted: #949494; --live: #f24651; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); font: 18px/1.45 system-ui, sans-serif; }
+    main { max-width: 420px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    p { color: var(--muted); }
+    label { display: block; margin: 20px 0 8px; color: var(--text); }
+    input { width: 100%; padding: 14px 16px; border-radius: 14px; border: 1px solid #2a3140; background: #0e1118; color: var(--text); font: inherit; letter-spacing: 0.12em; text-transform: uppercase; }
+    button { width: 100%; margin-top: 16px; padding: 14px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; font: inherit; font-weight: 700; }
+    .error { color: var(--live); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p>TBIPTV Xstream</p>
+    <h1>Unlock this Samsung TV</h1>
+    <p id="copy">£2.99 once. This television stays unlocked. Player only — no channels included. If you bought the app in Samsung Apps or LG Apps, you do not need this page.</p>
+    <form id="form">
+      <label for="code">Code from the TV</label>
+      <input id="code" name="code" maxlength="8" autocomplete="off" spellcheck="false" required>
+      <button type="submit">Pay £2.99</button>
+    </form>
+    <p class="error" id="error" hidden></p>
+    <p><a href="/">Back to TBIPTV Xstream</a></p>
+  </main>
+  <script>
+    var API = "https://tbiptv-activate.flat-hill-dc5c.workers.dev";
+    var params = new URLSearchParams(location.search);
+    var copy = document.getElementById("copy");
+    var error = document.getElementById("error");
+    if (params.get("paid") === "1") {
+      document.getElementById("form").hidden = true;
+      copy.textContent = "Paid. The TV unlocks on its own in a few seconds. You can go back to the television.";
+    } else if (params.get("cancelled") === "1") {
+      copy.textContent = "Payment was cancelled. Enter the code from the TV to try again.";
+    }
+    if (params.get("code")) document.getElementById("code").value = params.get("code");
+    document.getElementById("form").addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      error.hidden = true;
+      fetch(API + "/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ pairCode: document.getElementById("code").value })
+      }).then(function (res) { return res.json().then(function (data) { return { res: res, data: data }; }); })
+        .then(function (result) {
+          if (result.data.paid) {
+            document.getElementById("form").hidden = true;
+            copy.textContent = "This TV is already unlocked.";
+            return;
+          }
+          if (!result.res.ok || !result.data.checkoutUrl) throw new Error(result.data.error || "Could not start payment.");
+          location.href = result.data.checkoutUrl;
+        })
+        .catch(function (err) {
+          error.hidden = false;
+          error.textContent = err.message || "Could not start payment.";
+        });
+    });
+  </script>
+</body>
+</html>
