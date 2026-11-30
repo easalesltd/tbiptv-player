@@ -33,7 +33,7 @@ On iPhone it appears in CarPlay. On Android it appears in Android Auto. Browse H
 - Xbox and Windows: https://apps.microsoft.com/detail/9P69R4HTXG44
 - Android phone and tablet: https://play.google.com/store/apps/details?id=com.easalesltd.tbiptvxstream
 - Google TV: coming soon
-- Fire TV: coming soon
+- Fire TV: coming soon (Fire TV Stick 4K Select is Vega OS; older sticks are Fire OS)
 - Samsung TV: coming soon
 - LG TV: coming soon
 - Roku: coming soon
