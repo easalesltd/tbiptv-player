@@ -361,17 +361,25 @@
     h2 { font-size: 32px; margin: 0 0 18px; letter-spacing: -0.02em; }
     h3 { margin: 0 0 6px; font-size: 22px; }
     .lede { font-size: 22px; max-width: 40rem; margin: 0 0 16px; }
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      margin: 4px 0 16px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 15px;
+    .price {
+      margin: 0 0 14px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .price strong {
+      color: var(--accent);
+      font-size: 36px;
+      font-weight: 800;
+    }
+    .price span {
+      display: inline-block;
+      margin-left: 8px;
+      font-size: 16px;
       font-weight: 700;
+      letter-spacing: 0;
+      color: var(--text);
     }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .hero-outnow {
@@ -391,9 +399,14 @@
     .platforms-head h2 { margin: 0; }
     .platforms-head p {
       margin: 0;
-      color: var(--muted);
-      font-size: 16px;
-      font-weight: 700;
+      color: var(--text);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .platforms-head p strong {
+      color: var(--accent);
+      font-size: 24px;
     }
     .platform-group {
       margin: 18px 0 10px;
@@ -511,7 +524,7 @@
       font-weight: 700;
       line-height: 1.2;
     }
-    .hero { padding: 28px 0 12px; }
+    .hero { padding: 8px 0 12px; }
     .hero-shot { margin: 8px 0 18px; }
     figure { margin: 0; }
     .frame img {
@@ -952,12 +965,11 @@
         display: grid;
         grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
         column-gap: 40px;
-        align-items: start;
-        padding-top: 48px;
+        align-items: center;
+        padding-top: 12px;
       }
-      .hero h1 { grid-column: 1; grid-row: 1; margin-bottom: 12px; }
-      .hero-copy { grid-column: 1; grid-row: 2; }
-      .hero-shot { grid-column: 2; grid-row: 1 / span 2; margin: 0; align-self: center; }
+      .hero-copy { grid-column: 1; grid-row: 1; }
+      .hero-shot { grid-column: 2; grid-row: 1; margin: 0; align-self: center; }
       .steps { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
       .feature { grid-template-columns: 1fr 1fr; gap: 36px; }
       .feature.flip .feature-media { order: 2; }
@@ -1160,15 +1172,15 @@
   <div class="wrap">
     <main id="top">
       <section class="hero">
-        <h1 class="hero-in">TB IPTV – Xtream &amp; M3U Player</h1>
         <figure class="hero-shot phone-hero hero-in">
           <div class="phone-bezel">
             <img src="images/iphone/02-home.jpg" width="540" height="1174" alt="TB IPTV – Xtream &amp; M3U Player home on iPhone">
           </div>
         </figure>
         <div class="hero-copy hero-in">
+          <h1>TB IPTV – Xtream &amp; M3U Player</h1>
+          <p class="price"><strong>£2.99</strong> once <span>No subscription</span></p>
           <p class="lede">Bring your own Xtream or M3U playlist. Live TV, films and series, with Picture in Picture, and CarPlay or Android Auto in the car where supported. Player only — no channels.</p>
-          <p class="pill">£2.99 once · No app subscription · Player only</p>
           <p class="hero-outnow">Out now on iPhone, iPad, Android, Apple TV, Fire TV, Mac, Windows and Xbox · <a href="#get-it">See all platforms</a></p>
         </div>
       </section>
@@ -1176,7 +1188,7 @@
       <section id="get-it" class="platforms">
         <div class="platforms-head">
           <h2>Get TB IPTV – Xtream &amp; M3U Player</h2>
-          <p>£2.99 once · no subscription</p>
+          <p><strong>£2.99</strong> once · no subscription</p>
         </div>
 
         <h3 class="platform-group">Phone and tablet</h3>
