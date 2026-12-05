@@ -1,6 +1,6 @@
-# TBIPTV Xstream
+# TB IPTV – Xtream & M3U Player
 
-Pay once, no subscription. TBIPTV Xstream is an IPTV player for Xtream Codes or M3U playlists you already have.
+Pay once, no subscription. TB IPTV – Xtream & M3U Player is an IPTV player for Xtream Codes or M3U playlists you already have.
 
 In the car it appears in CarPlay on iPhone and Android Auto on Android. Browse Home, channels, films and series, search, and listen in Now Playing.
 
@@ -33,7 +33,7 @@ On iPhone it appears in CarPlay. On Android it appears in Android Auto. Browse H
 - Xbox and Windows: https://apps.microsoft.com/detail/9P69R4HTXG44
 - Android phone and tablet: https://play.google.com/store/apps/details?id=com.easalesltd.tbiptvxstream
 - Google TV: coming soon
-- Fire TV: on the Amazon Appstore. https://www.tbiptv.co.uk/amazon.html opens the listing for the visitor's country (Fire TV Stick 4K Select is Vega OS; older sticks are Fire OS)
+- Fire TV: coming soon (Fire TV Stick 4K Select is Vega OS; older sticks are Fire OS)
 - Samsung TV: coming soon
 - LG TV: coming soon
 - Roku: coming soon
