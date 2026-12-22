@@ -49,7 +49,7 @@
         "@type": "SoftwareApplication",
         "name": "TB IPTV – Xtream & M3U Player",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+, tvOS 17+, Android, Android TV, Tizen, webOS, Roku OS, Xbox, Windows 10+",
+        "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+, tvOS 17+, Android, Android TV, webOS, Roku OS, Xbox, Windows 10+",
         "softwareVersion": "1.3",
         "description": "Pay once, no subscription. TB IPTV – Xtream & M3U Player is an IPTV player for Xtream Codes or M3U playlists you already have. Live TV, films and series. It does not include channels.",
         "inLanguage": "en-GB",
@@ -71,7 +71,7 @@
           "While a stream plays: search channels, recent channels, lock the controls, and stream info",
           "PIN-locked or hidden categories, favourite folders and search"
         ],
-        "keywords": "IPTV player, Xtream Codes, TB IPTV, M3U, Picture in Picture, CarPlay, Android Auto, no subscription, one-time purchase, iPhone, iPhone Duo, iPad, Android, Google TV, Fire TV, Samsung TV, LG TV, Roku, Xbox, Windows, Mac, Apple TV, live TV",
+        "keywords": "IPTV player, Xtream Codes, TB IPTV, M3U, Picture in Picture, CarPlay, Android Auto, no subscription, one-time purchase, iPhone, iPhone Duo, iPad, Android, Google TV, Fire TV, LG TV, Roku, Xbox, Windows, Mac, Apple TV, live TV",
         "url": "https://www.tbiptv.co.uk/",
         "installUrl": "https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574",
         "downloadUrl": "https://apps.apple.com/gb/app/tbiptv-xstream/id6837183574",
@@ -171,7 +171,7 @@
             "name": "Does it have Picture in Picture?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Windows, Pop out is the picture only, in a window that stays on top, and the app stays open so you can change channel or title. On Google TV, Home keeps live TV in its window. On films, series and Xbox, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV, Samsung TV, LG TV or Roku."
+              "text": "Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Windows, Pop out is the picture only, in a window that stays on top, and the app stays open so you can change channel or title. On Google TV, Home keeps live TV in its window. On films, series and Xbox, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV, LG TV or Roku."
             }
           },
           {
@@ -203,7 +203,7 @@
             "name": "Which devices and OS versions are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later on Apple silicon or Intel. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Fire TV is on the Amazon Appstore. Google TV, Samsung TV, LG TV and Roku are on the way."
+              "text": "iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later on Apple silicon or Intel. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Fire TV is on the Amazon Appstore. Google TV, LG TV and Roku are on the way."
             }
           },
           {
@@ -235,7 +235,7 @@
             "name": "How does the Samsung TV licence work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "When Samsung TV is on Samsung Apps, you pay once on the TV with Samsung Checkout. There is no TBIPTV account. Sideload tests on a Developer-mode TV can pay on the phone instead."
+              "text": "A Developer-mode Samsung TV can pay once on the phone at tbiptv.co.uk/activate. There is no TBIPTV account."
             }
           },
           {
@@ -251,7 +251,7 @@
             "name": "How do refunds and support work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Refunds go through Apple, Microsoft, Samsung or LG using their store policies. A Developer-mode TV unlock paid on the phone is refunded through Stripe. TB IPTV – Xtream & M3U Player has no separate account. For bugs or ideas, use Questions and support on this page or github.com/easalesltd/tbiptv-player/issues."
+              "text": "Refunds go through Apple, Microsoft or LG using their store policies. A Developer-mode TV unlock paid on the phone is refunded through Stripe. TB IPTV – Xtream & M3U Player has no separate account. For bugs or ideas, use Questions and support on this page or github.com/easalesltd/tbiptv-player/issues."
             }
           }
         ]
@@ -336,8 +336,6 @@
       font-weight: 600;
       opacity: 0.82;
     }
-    .marks { display: inline-flex; align-items: center; gap: 6px; }
-    .marks svg { width: 20px; height: 20px; }
     .btn:hover { filter: brightness(1.08); }
     .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .btn.outline {
@@ -481,16 +479,6 @@
       width: 56px;
       height: 32px;
       align-self: flex-start;
-    }
-    .platform-card .marks {
-      height: 32px;
-      margin-bottom: 6px;
-      gap: 10px;
-    }
-    .platform-card .marks svg {
-      width: 32px;
-      height: 32px;
-      fill: currentColor;
     }
     .platform-card.is-soon {
       background: transparent;
@@ -1252,11 +1240,8 @@
             <span class="platform-badge">Coming soon</span>
           </div>
           <div class="platform-card is-soon" aria-disabled="true">
-            <span class="marks">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.8166 10.2808l.0459 2.6934h-.023l-.7793-2.6934h-1.2837v3.3925h.8481l-.0458-2.785h.023l.8366 2.785h1.2264v-3.3925zm-16.149 0l-.6418 3.427h.9284l.4699-3.1175h.0229l.4585 3.1174h.9169l-.6304-3.4269zm5.1805 0l-.424 2.6132h-.023l-.424-2.6132H6.5788l-.0688 3.427h.8596l.023-3.0832h.0114l.573 3.0831h.8711l.5731-3.083h.023l.0228 3.083h.8596l-.0802-3.4269zm-7.2664 2.4527c.0343.0802.0229.1949.0114.2522-.0229.1146-.1031.2292-.3324.2292-.2177 0-.3438-.126-.3438-.3095v-.3323H0v.2636c0 .7679.6074.9971 1.2493.9971.6189 0 1.1346-.2178 1.2149-.7794.0458-.298.0114-.4928 0-.5616-.1605-.722-1.467-.9283-1.5588-1.3295-.0114-.0688-.0114-.1375 0-.1834.023-.1146.1032-.2292.3095-.2292.2063 0 .321.126.321.3095v.2063h.8595v-.2407c0-.745-.6762-.8596-1.1576-.8596-.6074 0-1.1117.2063-1.2034.7564-.023.149-.0344.2866.0114.4585.1376.7106 1.364.9169 1.5358 1.3524m11.152 0c.0343.0803.0228.1834.0114.2522-.023.1146-.1032.2292-.3324.2292-.2178 0-.3438-.126-.3438-.3095v-.3323h-.917v.2636c0 .7564.596.9857 1.2379.9857.6189 0 1.1232-.2063 1.2034-.7794.0459-.298.0115-.4814 0-.5616-.1375-.7106-1.4327-.9284-1.5243-1.318-.0115-.0688-.0115-.1376 0-.1835.0229-.1146.1031-.2292.3094-.2292.1948 0 .321.126.321.3095v.2063h.848v-.2407c0-.745-.6647-.8596-1.146-.8596-.6075 0-1.1004.1948-1.192.7564-.023.149-.023.2866.0114.4585.1376.7106 1.341.9054 1.513 1.3524m2.8882.4585c.2407 0 .3094-.1605.3323-.2522.0115-.0343.0115-.0917.0115-.126v-2.533h.871v2.4642c0 .0688 0 .1948-.0114.2292-.0573.6419-.5616.8482-1.192.8482-.6303 0-1.1346-.2063-1.192-.8482 0-.0344-.0114-.1604-.0114-.2292v-2.4642h.871v2.533c0 .0458 0 .0916.0115.126 0 .0917.0688.2522.3095.2522m7.1518-.0344c.2522 0 .3324-.1605.3553-.2522.0115-.0343.0115-.0917.0115-.126v-.4929h-.3553v-.5043H24v.917c0 .0687 0 .1145-.0115.2292-.0573.6303-.596.8481-1.2034.8481-.6075 0-1.1461-.2178-1.2034-.8481-.0115-.1147-.0115-.1605-.0115-.2293v-1.444c0-.0574.0115-.172.0115-.2293.0802-.6419.596-.8482 1.2034-.8482s1.1347.2063 1.2034.8482c.0115.1031.0115.2292.0115.2292v.1146h-.8596v-.1948s0-.0803-.0115-.1261c-.0114-.0802-.0802-.2521-.3438-.2521-.2521 0-.321.1604-.3438.2521-.0115.0458-.0115.1032-.0115.1605v1.5702c0 .0458 0 .0916.0115.126 0 .0917.0917.2522.3323.2522"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.522 14.078h3.27v1.33h-4.847v-6.83h1.577v5.5zm6.74-1.274h1.284v1.195c-.236.09-.698.18-1.137.18-1.42 0-1.893-.721-1.893-2.186 0-1.398.45-2.221 1.869-2.221.791 0 1.24.248 1.612.722l.982-.903c-.6-.855-1.646-1.114-2.629-1.114-2.208 0-3.368 1.205-3.368 3.504 0 2.288 1.047 3.528 3.358 3.528 1.06 0 2.096-.27 2.66-.665V11.53h-2.739v1.274zM5.291 6.709a5.29 5.29 0 1 1 0 10.582 5.291 5.291 0 1 1 0-10.582m3.16 8.457a4.445 4.445 0 0 0 1.31-3.161v-.242l-.22.001H6.596v.494h2.662l-.001.015a3.985 3.985 0 0 1-3.965 3.708 3.95 3.95 0 0 1-2.811-1.165 3.952 3.952 0 0 1-1.164-2.811c0-1.061.414-2.059 1.164-2.81a3.951 3.951 0 0 1 2.81-1.164l.252.003v-.495l-.251-.003a4.475 4.475 0 0 0-4.47 4.469c0 1.194.465 2.316 1.309 3.161a4.444 4.444 0 0 0 3.16 1.31 4.444 4.444 0 0 0 3.162-1.31m-2.91-1.297V9.644H5.04v4.72h1.556v-.495H5.543zm-1.265-3.552a.676.676 0 1 0-.675.674.676.676 0 0 0 .675-.674"/></svg>
-            </span>
-            <span class="platform-name">Samsung and LG</span>
+            <svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.522 14.078h3.27v1.33h-4.847v-6.83h1.577v5.5zm6.74-1.274h1.284v1.195c-.236.09-.698.18-1.137.18-1.42 0-1.893-.721-1.893-2.186 0-1.398.45-2.221 1.869-2.221.791 0 1.24.248 1.612.722l.982-.903c-.6-.855-1.646-1.114-2.629-1.114-2.208 0-3.368 1.205-3.368 3.504 0 2.288 1.047 3.528 3.358 3.528 1.06 0 2.096-.27 2.66-.665V11.53h-2.739v1.274zM5.291 6.709a5.29 5.29 0 1 1 0 10.582 5.291 5.291 0 1 1 0-10.582m3.16 8.457a4.445 4.445 0 0 0 1.31-3.161v-.242l-.22.001H6.596v.494h2.662l-.001.015a3.985 3.985 0 0 1-3.965 3.708 3.95 3.95 0 0 1-2.811-1.165 3.952 3.952 0 0 1-1.164-2.811c0-1.061.414-2.059 1.164-2.81a3.951 3.951 0 0 1 2.81-1.164l.252.003v-.495l-.251-.003a4.475 4.475 0 0 0-4.47 4.469c0 1.194.465 2.316 1.309 3.161a4.444 4.444 0 0 0 3.16 1.31 4.444 4.444 0 0 0 3.162-1.31m-2.91-1.297V9.644H5.04v4.72h1.556v-.495H5.543zm-1.265-3.552a.676.676 0 1 0-.675.674.676.676 0 0 0 .675-.674"/></svg>
+            <span class="platform-name">LG</span>
             <span class="platform-note">Planned</span>
             <span class="platform-badge">Coming soon</span>
           </div>
@@ -1320,7 +1305,6 @@
               <button type="button" role="tab" aria-selected="false" data-device="tv">Apple TV</button>
               <button type="button" role="tab" aria-selected="false" data-device="googletv">Google TV <span class="soon">Soon</span></button>
               <button type="button" role="tab" aria-selected="false" data-device="firetv">Fire TV</button>
-              <button type="button" role="tab" aria-selected="false" data-device="samsung">Samsung <span class="soon">Soon</span></button>
               <button type="button" role="tab" aria-selected="false" data-device="lg">LG <span class="soon">Soon</span></button>
               <button type="button" role="tab" aria-selected="false" data-device="roku">Roku <span class="soon">Soon</span></button>
             </div>
@@ -1401,7 +1385,7 @@
           <article class="else-card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="14" height="10" rx="2"/><rect x="11" y="12" width="10" height="7" rx="1.5"/></svg>
             <h3>Picture in Picture</h3>
-            <p>On iPhone, iPad, Mac, and Android phones and tablets, leave the app and keep watching in a Picture in Picture window. On Windows, Pop out is the picture only, in a window that stays on top, and the app stays open so you can change channel or title. On Google TV, Home keeps live TV in its window. On films, series and Xbox, a mini player sits in the corner while you browse. On a computer, a double-click tucks the picture into the corner. Picture in Picture is not on Apple TV, Samsung TV, LG TV or Roku.</p>
+            <p>On iPhone, iPad, Mac, and Android phones and tablets, leave the app and keep watching in a Picture in Picture window. On Windows, Pop out is the picture only, in a window that stays on top, and the app stays open so you can change channel or title. On Google TV, Home keeps live TV in its window. On films, series and Xbox, a mini player sits in the corner while you browse. On a computer, a double-click tucks the picture into the corner. Picture in Picture is not on Apple TV, LG TV or Roku.</p>
           </article>
           <article class="else-card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><rect x="12" y="11" width="7" height="5" rx="1"/></svg>
@@ -1462,7 +1446,6 @@
               <button type="button" role="tab" aria-selected="false" data-update="tv">Apple TV</button>
               <button type="button" role="tab" aria-selected="false" data-update="googletv">Google TV <span class="soon">Soon</span></button>
               <button type="button" role="tab" aria-selected="false" data-update="firetv">Fire TV</button>
-              <button type="button" role="tab" aria-selected="false" data-update="samsung">Samsung <span class="soon">Soon</span></button>
               <button type="button" role="tab" aria-selected="false" data-update="lg">LG <span class="soon">Soon</span></button>
               <button type="button" role="tab" aria-selected="false" data-update="roku">Roku <span class="soon">Soon</span></button>
             </div>
@@ -1662,31 +1645,6 @@
               <li><span class="ver">1.4</span><span>Live TV has categories, a channel list and a preview. First OK plays in the window; the same channel again is full screen. Back keeps the picture going.</span></li>
               <li><span class="ver">1.4</span><span>The remote D-pad and OK move a white border around tabs, posters and channels.</span></li>
               <li><span class="ver">1.0</span><span>First Fire TV release: add your own Xtream Codes or M3U playlist, then watch live TV, films and series with the remote. No channels included.</span></li>
-            </ul>
-          </div>
-        </div>
-        <div class="update-panel" data-update-panel="samsung">
-          <p class="update-now">Coming soon. The first Samsung TV version is on the way.</p>
-          <div class="tracker" tabindex="0">
-            <ul class="tracker-list">
-              <li><span class="ver">1.0.28</span><span>Search says the playlist is still loading, instead of saying nothing matched.</span></li>
-              <li><span class="ver">1.0.27</span><span>The Picture button is no longer on the player. Pause, audio and subtitles stay.</span></li>
-              <li><span class="ver">1.0.12</span><span>Selected films, series and categories use one clean white border on the card. The TV’s extra glow around the highlight is turned off.</span></li>
-              <li><span class="ver">1.0.11</span><span>Home leaves a clear white border around the live window or poster you have selected, with more space between titles.</span></li>
-              <li><span class="ver">1.0.10</span><span>Series seasons and episode cards have more space, so the season picker and titles are easier to read.</span></li>
-              <li><span class="ver">1.0.9</span><span>When an episode finishes, the next one in that series starts on its own. Next is also on the player bar.</span></li>
-              <li><span class="ver">1.0.8</span><span>Home shows trending films and series from your playlist under the live window, instead of a generic film and series row.</span></li>
-              <li><span class="ver">1.0.7</span><span>The TV Guide opens on listings. Pick a category from a dropdown instead of a row of every group. The white highlight around films, series and categories sits fully around the item you are on.</span></li>
-              <li><span class="ver">1.0.6</span><span>The film and series progress bar sits above the player buttons. Those buttons can be highlighted with the remote and OK presses them.</span></li>
-              <li><span class="ver">1.0.5</span><span>Open an actor or director on a film or series page to see other titles with them in your playlist, instead of leaving the app for IMDb.</span></li>
-              <li><span class="ver">1.0.4</span><span>Live TV on Home stays in the live window. Films and series can be scrubbed: tap left or right for 10 seconds, or hold to move along and let go to play from there. Audio and subtitles are on the player bar.</span></li>
-              <li><span class="ver">1.0.4</span><span>Series has a season picker and episode cards. The TV Guide shows now, next and later listings instead of a copy of the channel list. Film pages scroll so you can read the cast.</span></li>
-              <li><span class="ver">1.0.3</span><span>Film and series pages show cast and director photos, a Wikipedia plot when the playlist has none, and IMDb or Wikipedia in the TV browser when those pages exist.</span></li>
-              <li><span class="ver">1.0.1</span><span>Pay once on the TV with Samsung Checkout. It stays on that television. There is no TBIPTV account, and no monthly app fee.</span></li>
-              <li><span class="ver">1.0</span><span>First Samsung TV release: add your own Xtream Codes or M3U playlist, then watch live TV, films and series with the remote. No channels included. Samsung Smart TVs from 2018 onward.</span></li>
-              <li><span class="ver">1.0</span><span>Home is a wide live stage with Continue watching, Sport on now, and poster shelves below, same idea as Apple TV.</span></li>
-              <li><span class="ver">1.0</span><span>On Live TV, the first click plays in the preview. Click the same channel again for full screen. Back keeps the picture going.</span></li>
-              <li><span class="ver">1.0</span><span>Movies and series keep a category list on the left and large posters on the right. The top menu is Home, Live, Movies, Series, Guide, Favourites, Search and Settings.</span></li>
             </ul>
           </div>
         </div>
@@ -1918,7 +1876,7 @@
           </article>
           <article class="card">
             <h3>Does it have Picture in Picture?</h3>
-            <p>Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Windows, Pop out is the picture only, in a window that stays on top, and the app stays open so you can change channel or title. On Google TV, Home keeps live TV in its window. On films, series and Xbox, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV, Samsung TV, LG TV or Roku.</p>
+            <p>Yes on iPhone, iPad, Mac, and Android phones and tablets. Leave the app and playback can continue in a Picture in Picture window. On Windows, Pop out is the picture only, in a window that stays on top, and the app stays open so you can change channel or title. On Google TV, Home keeps live TV in its window. On films, series and Xbox, a mini player sits in the corner while you browse. Picture in Picture is not on Apple TV, LG TV or Roku.</p>
           </article>
           <article class="card">
             <h3>Does it work with CarPlay and Android Auto?</h3>
@@ -1934,7 +1892,7 @@
           </article>
           <article class="card">
             <h3>Which devices and OS versions are supported?</h3>
-            <p>iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Fire TV is on the <a href="amazon.html">Amazon Appstore</a>. Google TV, Samsung TV, LG TV and Roku are on the way.</p>
+            <p>iPhone and iPad need iOS or iPadOS 17 or later. Mac needs macOS 14 or later. Apple TV needs tvOS 17 or later. Xbox and Windows are on the Microsoft Store. Android phone and tablet are on Google Play (Android 8 or later). Fire TV is on the <a href="amazon.html">Amazon Appstore</a>. Google TV, LG TV and Roku are on the way.</p>
           </article>
           <article class="card">
             <h3>What are Xtream Codes?</h3>
@@ -1950,7 +1908,7 @@
           </article>
           <article class="card">
             <h3>How does the Samsung TV licence work?</h3>
-            <p>When it is on Samsung Apps, you pay once on the TV with Samsung Checkout. There is no TBIPTV account. A Developer-mode TV that is not from the store can still pay on your phone at <a href="activate.html">tbiptv.co.uk/activate</a>.</p>
+            <p>A Developer-mode Samsung TV can pay once on your phone at <a href="activate.html">tbiptv.co.uk/activate</a>. There is no TBIPTV account.</p>
           </article>
           <article class="card">
             <h3>How does the LG TV licence work?</h3>
@@ -1958,7 +1916,7 @@
           </article>
           <article class="card">
             <h3>How do refunds and support work?</h3>
-            <p>Refunds are through <a href="https://reportaproblem.apple.com/">Apple</a>, <a href="https://account.microsoft.com/">Microsoft</a>, Samsung Apps or LG Apps under their store rules. A Developer-mode TV unlock paid on the phone is refunded through Stripe. There is no TBIPTV account. Bugs and ideas: use <a href="#feedback">Questions and support</a> below or <a href="https://github.com/easalesltd/tbiptv-player/issues">GitHub</a>.</p>
+            <p>Refunds are through <a href="https://reportaproblem.apple.com/">Apple</a>, <a href="https://account.microsoft.com/">Microsoft</a> or LG Apps under their store rules. A Developer-mode TV unlock paid on the phone is refunded through Stripe. There is no TBIPTV account. Bugs and ideas: use <a href="#feedback">Questions and support</a> below or <a href="https://github.com/easalesltd/tbiptv-player/issues">GitHub</a>.</p>
           </article>
         </div>
       </section>
@@ -2075,7 +2033,6 @@
         android: { frame: "phone", shots: set("android", " on Android") },
         googletv: { soon: true, message: "Google TV is coming soon. Add your own playlist, then watch with the remote. Home keeps live TV in its window, with films and series from your playlist underneath. On a film or episode, Back leaves it; left or right skips, and picture fit, audio and subtitles sit on the playing screen." },
         firetv: { soon: true, message: "Fire TV is on the Amazon Appstore. Fire TV Stick 4K Select has a TV Guide with catch-up when the playlist allows it, continue watching, and profiles that stay on the TV. Home keeps a live window, with films and series underneath. Older Fire OS sticks use the Fire OS app. <a href=\"amazon.html\">Get it on Amazon</a>." },
-        samsung: { soon: true, message: "Samsung TV is coming soon. Pay once on the TV with Samsung Checkout, then add your own playlist and watch with the remote. Home keeps live TV in its window, with trending films and series from your playlist underneath. Samsung Smart TVs from 2018 onward." },
         lg: { soon: true, message: "LG TV is coming soon. Pay once on the TV, then add your own playlist and watch with the remote. Home keeps live TV in its window, with trending films and series from your playlist underneath. webOS TVs from about 2018 onward." },
         roku: { soon: true, message: "Roku is coming soon. Add your own playlist, then watch live TV, films and series with the remote. Category lists open at the top. Cast names sit under photos you can open. A series lists episodes with the still on the left and the plot on the right. Home, Live, Movies, Series, Favourites and Settings. No channels included." },
         mac: { frame: "wide", shots: set("mac", " on Mac") },
