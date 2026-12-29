@@ -33,7 +33,7 @@ On iPhone it appears in CarPlay. On Android it appears in Android Auto. Browse H
 - Xbox and Windows: https://apps.microsoft.com/detail/9P69R4HTXG44
 - Android phone and tablet: https://play.google.com/store/apps/details?id=com.easalesltd.tbiptvxstream
 - Google TV: https://play.google.com/store/apps/details?id=com.easalesltd.tbiptvxstream
-- Fire TV: coming soon (Fire TV Stick 4K Select is Vega OS; older sticks are Fire OS)
+- Fire TV (new Vega OS sticks, including Fire TV Stick 4K Select, and older Fire OS sticks and Fire TVs): https://www.tbiptv.co.uk/amazon.html
 - Roku: coming soon
 
 ## Site
